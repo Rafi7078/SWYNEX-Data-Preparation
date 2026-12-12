@@ -1,0 +1,82 @@
+{
+  "source": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/titanic.csv",
+  "before": {
+    "rows": 891,
+    "columns": 15,
+    "missing_values": {
+      "survived": 0,
+      "pclass": 0,
+      "sex": 0,
+      "age": 177,
+      "sibsp": 0,
+      "parch": 0,
+      "fare": 0,
+      "embarked": 2,
+      "class": 0,
+      "who": 0,
+      "adult_male": 0,
+      "deck": 688,
+      "embark_town": 2,
+      "alive": 0,
+      "alone": 0
+    },
+    "duplicate_rows": 107,
+    "dtypes": {
+      "survived": "int64",
+      "pclass": "int64",
+      "sex": "str",
+      "age": "float64",
+      "sibsp": "int64",
+      "parch": "int64",
+      "fare": "float64",
+      "embarked": "str",
+      "class": "str",
+      "who": "str",
+      "adult_male": "bool",
+      "deck": "str",
+      "embark_town": "str",
+      "alive": "str",
+      "alone": "bool"
+    }
+  },
+  "after": {
+    "rows": 784,
+    "columns": 13,
+    "missing_values": {
+      "survived": 0,
+      "pclass": 0,
+      "sex": 0,
+      "age": 0,
+      "sibsp": 0,
+      "parch": 0,
+      "fare": 0,
+      "embarked": 0,
+      "class": 0,
+      "who": 0,
+      "adult_male": 0,
+      "embark_town": 0,
+      "alone": 0
+    },
+    "duplicate_rows": 4,
+    "dtypes": {
+      "survived": "int8",
+      "pclass": "int64",
+      "sex": "category",
+      "age": "float64",
+      "sibsp": "int64",
+      "parch": "int64",
+      "fare": "float64",
+      "embarked": "category",
+      "class": "category",
+      "who": "category",
+      "adult_male": "category",
+      "embark_town": "category",
+      "alone": "category"
+    }
+  },
+  "dropped_columns": [
+    "deck",
+    "alive"
+  ],
+  "input_path": "C:\\Users\\RAFI\\Documents\\ChatGPT\\Data_Science_Intership\\SWYNEX-Data-Preparation\\data\\raw\\titanic.csv"
+}
